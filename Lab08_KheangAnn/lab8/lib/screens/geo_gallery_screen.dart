@@ -148,9 +148,21 @@ class _GeoPhotoCardState extends State<_GeoPhotoCard>
   Future<void> _viewOnMap() async {
     final lat = widget.photo.latitude;
     final lng = widget.photo.longitude;
-    final uri = Uri.parse('https://maps.google.com/?q=$lat,$lng');
-    if (await canLaunchUrl(uri)) {
-      await launchUrl(uri, mode: LaunchMode.externalApplication);
+    final mapsUri = Uri.parse('https://maps.google.com/?q=$lat,$lng');
+    final browserUri = Uri.parse('https://www.google.com/maps/search/$lat,$lng');
+
+    try {
+      if (await canLaunchUrl(mapsUri)) {
+        await launchUrl(mapsUri, mode: LaunchMode.externalApplication);
+      } else if (await canLaunchUrl(browserUri)) {
+        await launchUrl(browserUri, mode: LaunchMode.externalApplication);
+      }
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('Cannot open map: $e')),
+        );
+      }
     }
   }
 

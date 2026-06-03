@@ -2,6 +2,7 @@
 
 ### Name: Kheang Ann   
 ### ID: p20230027               
+### Lab08
 
 #
 ### Exercise 1
@@ -101,7 +102,7 @@ class _ExpandableCardState extends State<ExpandableCard> {
   }
 }
 ```
-
+(![alt text](image.png))
 #
 ### Exercise 2
 ```
@@ -263,7 +264,7 @@ class DetailScreen extends StatelessWidget {
 }
 
 ```
-
+![alt text](image-1.png)
 #
 ### Exercise 3
 ```
@@ -286,7 +287,7 @@ class _SelfieScreenState
   // TODO 5: Dispose controller properly
 }
 ```
-***Solution***
+**Solution**
 ```
 // lib/screens/selfie_screen.dart
 import 'dart:io';
@@ -485,7 +486,7 @@ class _SelfieScreenState extends State<SelfieScreen> {
 }
 
 ```
-
+![alt text](image-2.png)
 #
 ### Exercise 4
 ```
@@ -615,6 +616,7 @@ class _CompassState extends State<CompassScreen> {
 }
 
 ```
+![alt text](image-3.png)
 #
 ### Exercise 5
 ```
@@ -640,7 +642,7 @@ class GeoGalleryScreen extends StatelessWidget {
   //   "No photos yet — tap + to capture"
 }
 ```
-***Solution***
+**Solution**
 ```
 // lib/screens/geo_gallery_screen.dart
 import 'dart:io';
@@ -938,3 +940,8 @@ class _GeoPhotoCardState extends State<_GeoPhotoCard>
 }
 
 ```
+![alt text](image-4.png)
+#
+<h1 align="center">
+  <a href="https://github.com/kheang-Ann/Lab-mobile-App-development.git">Link to GITHUB</a>
+</h1>

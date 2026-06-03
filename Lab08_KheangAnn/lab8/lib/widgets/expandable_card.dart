@@ -22,7 +22,7 @@ class _ExpandableCardState extends State<ExpandableCard> {
 
   @override
   Widget build(BuildContext context) {
-    // TODO 1: Card with Column → ListTile + AnimatedCrossFade
+    // TODO 1: Card with Column → ListTile + AnimatedCrossFade 
     return Card(
       margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
       elevation: 3,

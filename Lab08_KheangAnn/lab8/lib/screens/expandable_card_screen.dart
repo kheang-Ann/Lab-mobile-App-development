@@ -27,7 +27,7 @@ class ExpandableCardScreen extends StatelessWidget {
           ),
           ExpandableCard(
             title: 'What is Dart?',
-            content: const Text(
+            content: const Text(  
               'Dart is a client-optimised language for fast apps on any platform. '
               'It is strongly typed, object-oriented, and compiles to native ARM code.',
             ),
@@ -52,7 +52,7 @@ class ExpandableCardScreen extends StatelessWidget {
               'when open (180°) and turns: 0 when closed, animated over 250 ms '
               'with Curves.easeInOut.',
             ),
-          ),
+          ), 
         ],
       ),
     );
